@@ -33,7 +33,7 @@ py test_anomaly.py
 ```
 
 4. **Open the live dashboard:**
-Navigate to `http://127.0.0` in your browser.
+   Navigate to `http://localhost:8000/dashboard` in your browser.
 
 ## API Endpoints
 * `GET /` — Health check (`{"message": "Anomaly Detector API is running"}`)
